@@ -1,4 +1,4 @@
-# ResourceManager
+# Resource Manager
 
 ## About
 
