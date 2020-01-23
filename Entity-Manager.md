@@ -1,4 +1,4 @@
-# EntityManager
+# Entity Manager
 
 ## About
 
