@@ -1,4 +1,4 @@
-# SceneManager
+# Scene Manager
 
 ## About
 
