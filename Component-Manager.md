@@ -1,4 +1,4 @@
-# ComponentManager
+# Component Manager
 
 ## About
 
